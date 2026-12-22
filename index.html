@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding supports ordinary text and symbols. -->
+  <meta charset="UTF-8">
+
+  <!-- Makes the layout adapt to phones and computers. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Text shown in the browser tab. -->
+  <title>TaskFlow | Task Manager</title>
+
+  <!-- Connect the design and JavaScript files. -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Main container for the entire application. -->
+  <main class="app">
+
+    <!-- Application heading and introduction. -->
+    <h1>TaskFlow</h1>
+    <p>Organise your day, one task at a time.</p>
+
+    <!-- Form used to create a new task. -->
+    <form id="task-form">
+      <label for="task-input">New task</label>
+
+      <div class="form-controls">
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Enter a task..."
+          maxlength="200"
+          required
+        >
+
+        <button type="submit">Add task</button>
+      </div>
+    </form>
+
+    <!-- JavaScript updates this count automatically. -->
+    <p id="task-count" aria-live="polite">
+      0 tasks remaining
+    </p>
+
+    <!-- JavaScript inserts task items into this list. -->
+    <ul id="task-list" aria-label="Your tasks"></ul>
+
+  </main>
+</body>
+</html>

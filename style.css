@@ -1,0 +1,89 @@
+/* Apply predictable sizing to every element. */
+* {
+  box-sizing: border-box;
+}
+
+/* Style the whole page. */
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #202938;
+}
+
+/* Centre the application and create its white card. */
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px #00000010;
+}
+
+/* Make form labels clear. */
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Place the input and Add button beside each other. */
+.form-controls {
+  display: flex;
+  gap: 8px;
+}
+
+/* Let the input use the available width. */
+input[type="text"] {
+  min-width: 0;
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd2df;
+  border-radius: 6px;
+}
+
+/* Give buttons a consistent appearance. */
+button {
+  padding: 12px 16px;
+  cursor: pointer;
+  border: 0;
+  border-radius: 6px;
+  background: #2457d6;
+  color: white;
+}
+
+/* Show a visual response when hovering over a button. */
+button:hover {
+  background: #1944ae;
+}
+
+/* Style each task row. */
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+  padding: 12px;
+  background: #f3f5f9;
+  border-radius: 6px;
+}
+
+/* Allow task names to occupy the remaining space. */
+li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+/* Cross out completed tasks. */
+li.done span {
+  text-decoration: line-through;
+  color: #687386;
+}
+
+/* Make the layout fit small phone screens. */
+@media (max-width: 420px) {
+  .form-controls {
+    flex-direction: column;
+  }
+}
